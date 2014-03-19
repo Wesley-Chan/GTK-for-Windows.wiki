@@ -1,5 +1,3 @@
-# Instructions for setting up a building environment
-
 This file shows you how to set up a building environment with MinGW-w64, MSYS and the other tools. Make sure you read [README.md](https://github.com/Wesley-Chan/GTK-for-Windows/blob/master/README.md) before reading this.
 
 1. Go to `/z_Install`.
