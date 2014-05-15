@@ -12,4 +12,4 @@ Please see [Instructions for setting up a building environment](https://github.c
 ***
 
 ### Instructions for building the libraries
-Please see [Instructions for building the libraries](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Instructions-for-building-the-libraries). You probably want to setup a building environment first if you haven't do so yet.
+Please see [Instructions for building the libraries](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Instructions-for-building-the-libraries). You probably want to setup a building environment first if you haven't done so yet.
