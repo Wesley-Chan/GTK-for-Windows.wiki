@@ -1,6 +1,6 @@
 This file shows you how to set up a building environment with MinGW-w64, MSYS and the other tools. Make sure you read [README.md](https://github.com/Wesley-Chan/GTK-for-Windows/blob/master/README.md) before reading this.
 
-1. Go to `/z_Install`.
+1. Start a Command Prompt as an Administrator. `CD` into `/z_Install`.
 
 2. Run `0_DOWNLOAD_ALL.bat` to download all the tools needed automatically. If you're sure that you got some of them exactly, you can put them into those folders correspondingly. The download script will have them skipped.
 
