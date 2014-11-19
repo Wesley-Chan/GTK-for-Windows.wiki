@@ -6,7 +6,7 @@ This file shows you how to build GTK+ and its dependencies. Make sure you read `
 
         echo D:/libs                /libs>> c:\msys\etc\fstab
 
-3. 1. Open a MSYS shell as an Administrator. Change the current directory to `/libs` and run `DOWNLOAD_ALL.sh` to download all the source code tarballs. 
+3. Open a MSYS shell as an Administrator. Change the current directory to `/libs` and run `DOWNLOAD_ALL.sh` to download all the source code tarballs. 
 
         cd /libs
         ./DOWNLOAD_ALL.sh
