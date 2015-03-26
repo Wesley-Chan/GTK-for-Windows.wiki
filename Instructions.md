@@ -38,6 +38,7 @@ and
 
 ### How to use these files?
 You probably know how to program, don't you?
+
 1. Write your own GTK+ or gtkmm (or both) source code.
 1. Open a Windows command prompt. Administrative privileges not needed this time.
 1. Type `set PATH=C:\msys\opt\bin;C:\MinGW\bin;%PATH%` and press Enter. This will allow you to use MinGW GCC and GTK+/gtkmm in this command prompt. If you've moved these files after building GTK+, change the line correspondingly.
