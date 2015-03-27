@@ -95,6 +95,6 @@ Put these two files in the same folder. Change the directory of the command prom
     $(BIN): $(SOURCE)
     	$(CXX) $(CXXFLAGS) $(SOURCE) -o $(BIN) $(LDLIBS)
 
-Build and run it as the example of GTK+ above.
+Build and run it like how you build and run the example of GTK+ above.
 ***
 If you have encountered any problem, please go to [FAQ](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/FAQ)
