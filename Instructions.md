@@ -46,7 +46,7 @@ to build your program. But Windows command prompt doesn't have the ability to us
 1. Build the application from your source code.
 1. Run the application.
 
-####Here's an minimal working example of GTK+.  
+####Here's a minimal working example of GTK+.  
 *Source code below. Save it as `gtk_example.c`.*
 
     #include <gtk/gtk.h>
@@ -74,7 +74,7 @@ to build your program. But Windows command prompt doesn't have the ability to us
 
 Put these two files in the same folder. Change the directory of the command prompt which we formally discussed about to that folder. Type `mingw32-make -f Makefile_gtk` in the command prompt and press Enter, and compilation starts. After that, type `gtk_example.exe` and press Enter, you'll see a blank GTK+ window, if everything goes well.
 
-####Here's another minimal working example for gtkmm.  
+####Here's a minimal working example for gtkmm.  
 *Source code below. Save it as `gtkmm_example.cpp`.*
 
     #include <gtkmm.h>
