@@ -63,6 +63,6 @@ Q: My application is dynamically linked to the libraries. Can I link them static
 A: Sure, you can link it statically, **only if you have the static libraries**.
 
 ***
-Q: So, can I build a static version?
+Q: So, can I build a static version?  
 A: Unfortunately, GLib doesn't officially support being built statically in Windows. And that's probably not the only reason which blocks the way. I've tried twice, trying to build them into static libraries. One failed. The other one, I got all of them in static version, but they don't link.  
 In conclusion, GTK+ is not meant to be linked statically in Windows. But you're always appreciated to contribute.
