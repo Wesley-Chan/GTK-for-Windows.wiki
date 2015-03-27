@@ -20,13 +20,13 @@ and
 1. Start a Windows command prompt as an administrator.
 1. Change the directory to `z_Install`. I mean, in that command prompt.
 1. If you're feeling lucky, just type `INSTALL_ALL.bat` and hit Enter. Please **don't** do it by right clicking and select `Run as administrator`.
-1. As the command prompt being wordy and sometimes ask you to hit any key (or Enter), just do it. But it will also ask you the location of MinGW once (hit y, Enter then n, Enter). Anyway, be aware of the screen and follow the instructions and catch the errors (if any) on it. Simple, huh?
+1. As the command prompt being wordy and sometimes ask you to hit any key (or Enter), just do it. But it will also ask you the location of MinGW once (hit y & Enter then n & Enter). Anyway, be aware of the screen and follow the instructions. Simple, huh?
 
-You should now have a working copy of msys and MinGW.
+When the command prompt goes away, you should now have a working copy of msys and MinGW.
 
 ***
 ## Instructions for building the libraries
-1. Start a msys shell as an administrator. You can do this by right clicking on `C:\msys\msys.bat`.
+1. Start a msys shell as an administrator. You can do this by right clicking on `C:\msys\msys.bat` and choose `Run as administrator`.
 1. Change the directory to `libs`. Again, I mean in that msys shell.
 1. Type `./DOWNLOAD_ALL.sh` and hit Enter. Let it download source code tarballs for you.
 1. Prepare a movie (no, p0rn is not gonna work) and a cup of tea, then type `./BUILD_ALL.sh` and hit Enter.
@@ -40,9 +40,7 @@ The files you want are already in C:\msys\opt.
 1. Write your own GTK+ or gtkmm (or both) source code.
 1. Open a Windows command prompt. Administrative privileges not needed this time.
 1. Type `set PATH=C:\msys\opt\bin;C:\MinGW\bin;%PATH%` and press Enter. This will allow you to use MinGW GCC and GTK+/gtkmm in this command prompt. If you've moved these files after building GTK+, change the line correspondingly.
-1. Always use a makefile. In Linux bash shell, you can just call
-    gcc example.c `pkg-config gtk+-3.0 --cflags --libs`
-to build your program. But Windows command prompt doesn't have the ability to use the output of an application as an argument in commandline. That's why you should hire a makefile.
+1. Write a makefile.
 1. Build the application from your source code.
 1. Run the application.
 
