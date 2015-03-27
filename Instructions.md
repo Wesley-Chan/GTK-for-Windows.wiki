@@ -21,10 +21,10 @@ and
 1. Change the directory to `z_Install`. I mean, in that command prompt.
 1. If you're feeling lucky, just type `INSTALL_ALL.bat` and hit Enter. Please **don't** do it by right clicking and select `Run as administrator`.
 1. As the command prompt being wordy and sometimes ask you to hit any key (or Enter), just do it. But it will also ask you the location of MinGW once (hit y, Enter then n, Enter). Anyway, be aware of the screen and follow the instructions and catch the errors (if any) on it. Simple, huh?
-1. You should now have a working copy of msys and MinGW.
+
+You should now have a working copy of msys and MinGW.
 
 ***
-
 ## Instructions for building the libraries
 1. Start a msys shell as an administrator. You can do this by right clicking on `C:\msys\msys.bat`.
 1. Change the directory to `libs`. Again, I mean in that msys shell.
@@ -32,10 +32,10 @@ and
 1. Prepare a movie (no, p0rn is not gonna work) and a cup of tea, then type `./BUILD_ALL.sh` and hit Enter.
 1. Watch the movie. Allow your PC a few hours to build them.
 1. Check the log files in `libs/logs`. See if anything wrong.
-1. The files you want are already in C:\msys\opt.
+
+The files you want are already in C:\msys\opt.
 
 ***
-
 ## How to use these files?
 1. Write your own GTK+ or gtkmm (or both) source code.
 1. Open a Windows command prompt. Administrative privileges not needed this time.
@@ -100,5 +100,5 @@ Save it as `gtkmm_example.cpp`.
     	$(CXX) $(CXXFLAGS) $(SOURCE) -o $(BIN) $(LDLIBS)
 Save it as `Makefile_gtkmm`.
 Build and run it as the example of GTK+ above.
-
+***
 If you have encountered any problem, please go [trouble shooting](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Trouble-shooting)
