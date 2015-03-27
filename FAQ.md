@@ -20,3 +20,24 @@ A: You can check the log files in `/lib/logs` after building the libraries, and 
 ***
 Q: Where's the building result?  
 A: `C:\msys\opt`.
+
+***
+Q: How can I install these libraries?  
+A: They don't need to be installed. Just put them anywhere in your hard drive.
+
+***
+Q: I can't use my libraries. It says, *process_begin: CreateProcess(NULL, pkg-config --cflags gtk+-3.0, ...) failed*.  
+A: Did you set up %PATH%, the environment variable correctly? `C:\msys\opt\bin` has to be a part of the value of this variable.
+
+***
+Q: How to correctly set up %PATH%?  
+A: To build a GTK+ application, two things must exist in %PATH%: MinGW-w64 GCC and the GTK+ libraries. They're `C:\MinGW\bin` and `C:\msys\opt\bin`, respectively. Personally I don't recommend putting these in the default value of %PATH%. May fuck up something.
+
+In a command prompt window, intput
+
+    set PATH=C:\msys\opt\bin;C:\MinGW\bin;%PATH%
+
+and press Enter. Then you can build your GTK+ application in the lifespan of this command prompt.
+
+Make a batch file if you find typing this all the time a chore.  
+If you moved `C:\msys\opt` and/or `C:\MinGW\bin` somewhere else, modify that line correspondingly.
