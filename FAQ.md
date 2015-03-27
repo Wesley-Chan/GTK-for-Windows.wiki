@@ -42,6 +42,14 @@ Q: How can I link the libraries into my GTK+/gtkmm program?
 A: Please read the [insctructions](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Instructions#how-to-use-these-files).
 
 ***
+Q: I don't like makefiles. Can I not using one?  
+A: No. In Linux bash shell, you can just call
+
+    gcc example.c `pkg-config gtk+-3.0 --cflags --libs`
+
+to build your program. But Windows command prompt doesn't have the ability to use the output of an application as an argument in commandline. That's why you should hire a makefile.
+
+***
 Q: I can't use my libraries. It says, *process_begin: CreateProcess(NULL, pkg-config --cflags gtk+-3.0, ...) failed*.  
 A: Did you set up %PATH%, the environment variable correctly? `C:\msys\opt\bin` has to be a part of the value of this variable.
 
