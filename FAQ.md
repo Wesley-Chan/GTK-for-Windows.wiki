@@ -6,7 +6,7 @@ A: The scripts do nothing evil. There're two places actually need elevated privi
 
 ***
 Q: What compiler are you using?  
-A: MinGW-w64 GCC 4.9.2, posix, sjlj.
+A: MinGW-w64 GCC 4.9.2, posix, sjlj. Link [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/4.9.2/threads-posix/sjlj/).
 
 ***
 Q: Can I use another compiler?  
