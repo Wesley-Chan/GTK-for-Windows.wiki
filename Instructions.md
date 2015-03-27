@@ -46,8 +46,9 @@ to build your program. But Windows command prompt doesn't have the ability to us
 1. Build the application from your source code.
 1. Run the application.
 
-####Here's an minimal working example of GTK+.
-*Source code below.*
+####Here's an minimal working example of GTK+.  
+*Source code below. Save it as `gtk_example.c`.*
+
     #include <gtk/gtk.h>
     
     int main(int argc, char * argv[])
@@ -59,24 +60,23 @@ to build your program. But Windows command prompt doesn't have the ability to us
         gtk_main();
         return 0;
     }
-Save it as `gtk_example.c`.
-*Makefile below.*
+
+*Makefile below. Save it as `Makefile_gtk`.*
+
     CC=gcc
     CFLAGS=$(shell pkg-config --cflags gtk+-3.0)
     LDLIBS=$(shell pkg-config --libs gtk+-3.0)
     SOURCE=gtk_example.c
     BIN=gtk_example.exe
     
-    .PHONY: release
-    release: $(BIN)
-    
     $(BIN): $(SOURCE)
 	    $(CC) $(CFLAGS) $(SOURCE) -o $(BIN) $(LDLIBS)
-Save it as `Makefile_gtk`.
+
 Put these two files in the same folder. Change the directory of the command prompt which we formally discussed about to that folder. Type `mingw32-make -f Makefile_gtk` in the command prompt and press Enter, and compilation starts. After that, type `gtk_example.exe` and press Enter, you'll see a blank GTK+ window, if everything goes well.
 
-####Here's another minimal working example for gtkmm.
-*Source code below.*
+####Here's another minimal working example for gtkmm.  
+*Source code below. Save it as `gtkmm_example.cpp`.*
+
     #include <gtkmm.h>
     
     int main(int argc, char * argv[])
@@ -85,20 +85,18 @@ Put these two files in the same folder. Change the directory of the command prom
         Gtk::Window Window_main;
         return app->run(Window_main);
     }
-Save it as `gtkmm_example.cpp`.
-*Makefile below.*
+
+*Makefile below. Save it as `Makefile_gtkmm`.*
+
     CXX=g++
     CXXFLAGS=$(shell pkg-config --cflags gtkmm-3.0)
     LDLIBS=$(shell pkg-config --libs gtkmm-3.0)
     SOURCE=gtkmm_example.cpp
     BIN=gtkmm_example.exe
     
-    .PHONY: release
-    release: $(BIN)
-    
     $(BIN): $(SOURCE)
     	$(CXX) $(CXXFLAGS) $(SOURCE) -o $(BIN) $(LDLIBS)
-Save it as `Makefile_gtkmm`.
+
 Build and run it as the example of GTK+ above.
 ***
 If you have encountered any problem, please go [trouble shooting](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Trouble-shooting)
