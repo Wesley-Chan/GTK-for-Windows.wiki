@@ -1,7 +1,9 @@
+##General questions
+
 Q: Why your scripts need elevated privileges? Are you f**king scamming me?  
 A: The scripts do nothing evil. There're two places actually need elevated privileges.
 
-1. GTK+ needs Adwaita icon theme (since 3.15 IIRC), and Adwaita icon theme needs the font Droid Sans. So, I'm going to install that font on your system, which needs writing access to %SYSTEMROOT%\Fonts. If you don't like the files I provide, you can [download](http://www.fontsquirrel.com/fonts/droid-sans) by yourself.
+1. GTK+ needs Adwaita icon theme (since 3.15 IIRC), and Adwaita icon theme needs the font Droid Sans. So, I'm going to install that font on your system, which needs writing access to %SYSTEMROOT%\Fonts. If you don't like the files I provide, you can [download](http://www.fontsquirrel.com/fonts/droid-sans) them by yourself.
 1. `gtk-update-icon-cache.exe` itself has to be run as administrator (go try it). When building GTK+, the makefile will run it for some reason (I didn't dig deep into that).
 
 ***
@@ -13,9 +15,14 @@ Q: Can I use another compiler?
 A: This project was used to compile GTK+ by MinGW-w64 GCC, win32, dwarf. It worked. You can also try win32/sjlj and posix/dwarf. They might work, too. But I suppose the original MinGW GCC cannot build glib>2.40.0 without a serious hack.  
    MSVC? I don't know.
 
+##About building and installing GTK+/gtkmm libraries
+
+Q: How can I build GTK+/gtkmm libraries with your project?  
+A: Please read the [insctructions](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Instructions).
+
 ***
-Q: How do I know whether the building is successful?  
-A: You can check the log files in `/lib/logs` after building the libraries, and see if any error occurred.
+Q: How can I tell if the building is successful?  
+A: You can check the log files in `lib/logs` after building the libraries, and see if any error occurred.
 
 ***
 Q: Where's the building result?  
@@ -28,6 +35,11 @@ A: They don't need to be installed. Just put them anywhere in your hard drive.
 ***
 Q: How can I remove these libraries?  
 A: Delete the folder `C:\msys\opt`. You can delete the whole `C:\msys` and `C:\MinGW` too, if you don't need them anymore.
+
+##About using the libraries
+
+Q: How can I link the libraries into my GTK+/gtkmm program?  
+A: Please read the [insctructions](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Instructions#how-to-use-these-files).
 
 ***
 Q: I can't use my libraries. It says, *process_begin: CreateProcess(NULL, pkg-config --cflags gtk+-3.0, ...) failed*.  
@@ -45,3 +57,12 @@ and press Enter. Then you can build your GTK+ application in the lifespan of thi
 
 Make a batch file if you find typing this all the time a chore.  
 If you moved `C:\msys\opt` and/or `C:\MinGW\bin` somewhere else, modify that line correspondingly.
+
+***
+Q: My application is dynamically linked to the libraries. Can I link them statically?  
+A: Sure, you can link it statically, **only if you have the static libraries**.
+
+***
+Q: So, can I build a static version?
+A: Unfortunately, GLib doesn't officially support being built statically in Windows. And that's probably not the only reason which blocks the way. I've tried twice, trying to build them into static libraries. One failed. The other one, I got all of them in static version, but they don't link.  
+In conclusion, GTK+ is not meant to be linked statically in Windows. But you're always appreciated to contribute.
