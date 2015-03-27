@@ -26,6 +26,10 @@ Q: How can I install these libraries?
 A: They don't need to be installed. Just put them anywhere in your hard drive.
 
 ***
+Q: How can I remove these libraries?  
+A: Delete the folder `C:\msys\opt`. You can delete the whole `C:\msys` and `C:\MinGW` too, if you don't need them anymore.
+
+***
 Q: I can't use my libraries. It says, *process_begin: CreateProcess(NULL, pkg-config --cflags gtk+-3.0, ...) failed*.  
 A: Did you set up %PATH%, the environment variable correctly? `C:\msys\opt\bin` has to be a part of the value of this variable.
 
