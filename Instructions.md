@@ -99,4 +99,4 @@ Put these two files in the same folder. Change the directory of the command prom
 
 Build and run it as the example of GTK+ above.
 ***
-If you have encountered any problem, please go [trouble shooting](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Trouble-shooting)
+If you have encountered any problem, please go to [FAQ](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/FAQ)
