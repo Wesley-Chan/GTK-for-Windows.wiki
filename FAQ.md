@@ -1,31 +1,13 @@
-Q: How to open a Windows command line console?
+Q: Why your scripts need elevated privileges? Are you f**king scamming me?  
+A: The scripts do nothing evil. There're two places actually need elevated privileges.
 
-A: There're several ways to do that.
-
-* Press `WinKey+R`, and type `cmd`, and then press Enter.
-* Click the `Start` at the bottom left corner of the desktop and find `Run`. type `cmd` and press Enter.
-* Go to `C:\WINDOWS\system32\` and double click `cmd.exe`.
+1. GTK+ needs Adwaita icon theme (since 3.15 IIRC), and Adwaita icon theme needs the font Droid Sans. So, I'm going to install that font on your system, which needs writing access to %SYSTEMROOT%\Fonts. If you don't like the files I provide, you can [download](http://www.fontsquirrel.com/fonts/droid-sans) by yourself.
+1. `gtk-update-icon-cache.exe` itself has to be run as administrator (go try it). When building GTK+, the makefile will run it for some reason (I didn't dig deep into that).
 
 ***
-
-Q: How to open a MSYS shell (bash)?
-
-A: Go to `C:\msys\` and double click `msys.bat`.
+Q: How do I know whether the building is successful?  
+A: You can check the log files in `/lib/logs` after building the libraries, and see if any error occurred.
 
 ***
-
-Q: How do I know whether the building is successful?
-
-A: You can check the log files in `/lib/logs` any time you want.
-
-***
-
-Q: Where's the building result?
-
-A: The binaries you built lies in `/opt`, i.e. `C:\msys\opt`.
-
-***
-
-Q: I stopped the building halfway. What should I do?
-
-A: You can continue the building from where it stopped. Find out the last library it was building by checking the log files. Then delete the folder extracted from the tarball by its building script (e.g. `/libs/atk/atk-2.11.90/`) and run `BUILD_ALL.sh` again after remarking the ones which are already built by adding a `#` to the start of the line.
+Q: Where's the building result?  
+A: `C:\msys\opt`.
