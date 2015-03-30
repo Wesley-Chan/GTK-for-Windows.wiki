@@ -59,9 +59,9 @@ A: Did you set up %PATH%, the environment variable correctly? `C:\msys\opt\bin` 
 
 ***
 Q: How to correctly set up %PATH%?  
-A: To build a GTK+ application, two things must exist in %PATH%: MinGW-w64 GCC and the GTK+ libraries. They're `C:\MinGW\bin` and `C:\msys\opt\bin`, respectively. Personally I don't recommend putting these in the default value of %PATH%. May fuck up something.
+A: To build a GTK+ application, two things must exist in %PATH%: MinGW-w64 GCC and the GTK+ libraries. They're `C:\MinGW\bin` and `C:\msys\opt\bin`, respectively, if you didn't do anything after building the libraries. Personally I don't recommend putting these in the default value of %PATH%. May fuck up something.
 
-In a command prompt window, intput
+So here's what you should do. Open up a command prompt window, intput
 
     set PATH=C:\msys\opt\bin;C:\MinGW\bin;%PATH%
 
