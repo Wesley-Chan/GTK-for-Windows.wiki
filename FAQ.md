@@ -42,12 +42,16 @@ Q: How can I link the libraries into my GTK+/gtkmm program?
 A: Please read the [insctructions](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Instructions#how-to-use-these-files).
 
 ***
-Q: I don't like makefiles. Can I not using one?  
-A: No. In Linux bash shell, you can just call
+Q: I don't like makefiles. Can I build my application without using one?  
+A: Yes. In Linux bash shell, you can just call
 
     gcc example.c `pkg-config gtk+-3.0 --cflags --libs`
 
-to build your program. But Windows command prompt doesn't have the ability to use the output of an application as an argument in commandline. That's why you should hire a makefile.
+to build your program. This is going to execute whatever between the two backticks (\`), and replace it literally with the return value (string). So the line above is equivalent to this (the location of the libraries depends on where you put them):
+
+    gcc example.c -mms-bitfields -pthread -mms-bitfields -IC:/msys/opt/include/gtk-3.0 -I/opt/include-IC:/msys/opt/include/cairo -IC:/msys/opt/include -IC:/msys/opt/include/pango-1.0 -IC:/msys/opt/include/atk-1.0 -IC:/msys/opt/include/cairo -IC:/msys/opt/include/pixman-1 -IC:/msys/opt/include -IC:/msys/opt/include -IC:/msys/opt/include/freetype2 -IC:/msys/opt/include -IC:/msys/opt/include/libpng16 -IC:/msys/opt/include -IC:/msys/opt/include/freetype2 -IC:/msys/opt/include -IC:/msys/opt/include/libpng16 -IC:/msys/opt/include/gdk-pixbuf-2.0 -IC:/msys/opt/include/libpng16 -IC:/msys/opt/include/glib-2.0 -IC:/msys/opt/lib/glib-2.0/include -LC:/msys/opt/lib -lgtk-3 -lgdk-3 -lgdi32 -limm32 -lshell32 -lole32 -Wl,-luuid -lwinmm -lz -lpangocairo-1.0 -lpangowin32-1.0 -lgdi32 -lpango-1.0 -lm -latk-1.0 -lcairo-gobject -lcairo -lgdk_pixbuf-2.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0 -lintl
+
+But Windows command prompt doesn't have the ability to use the output of an application as an argument in command line. If you're feeling comfortable copying & pasting this all the time, you can just go with bare command line solution.
 
 ***
 Q: I can't use my libraries. It says, *process_begin: CreateProcess(NULL, pkg-config --cflags gtk+-3.0, ...) failed*.  
