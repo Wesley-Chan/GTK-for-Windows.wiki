@@ -51,17 +51,17 @@ to build your program. This is going to execute whatever between the two backtic
 
     gcc example.c -mms-bitfields -pthread -mms-bitfields -IC:/msys/opt/include/gtk-3.0 -I/opt/include-IC:/msys/opt/include/cairo -IC:/msys/opt/include -IC:/msys/opt/include/pango-1.0 -IC:/msys/opt/include/atk-1.0 -IC:/msys/opt/include/cairo -IC:/msys/opt/include/pixman-1 -IC:/msys/opt/include -IC:/msys/opt/include -IC:/msys/opt/include/freetype2 -IC:/msys/opt/include -IC:/msys/opt/include/libpng16 -IC:/msys/opt/include -IC:/msys/opt/include/freetype2 -IC:/msys/opt/include -IC:/msys/opt/include/libpng16 -IC:/msys/opt/include/gdk-pixbuf-2.0 -IC:/msys/opt/include/libpng16 -IC:/msys/opt/include/glib-2.0 -IC:/msys/opt/lib/glib-2.0/include -LC:/msys/opt/lib -lgtk-3 -lgdk-3 -lgdi32 -limm32 -lshell32 -lole32 -Wl,-luuid -lwinmm -lz -lpangocairo-1.0 -lpangowin32-1.0 -lgdi32 -lpango-1.0 -lm -latk-1.0 -lcairo-gobject -lcairo -lgdk_pixbuf-2.0 -lgio-2.0 -lgobject-2.0 -lglib-2.0 -lintl
 
-But Windows command prompt doesn't have the ability to use the output of an application as an argument in command line. If you're feeling comfortable copying & pasting this all the time, you can just go with bare command line solution.
+But Windows command prompt doesn't have the ability to use the output of an application as an argument in command line. If you're feeling comfortable copying & pasting this all the time, you can just go with this bare command line solution.
 
 ***
 Q: I can't use my libraries. It says, *process_begin: CreateProcess(NULL, pkg-config --cflags gtk+-3.0, ...) failed*.  
-A: Did you set up %PATH%, the environment variable correctly? `C:\msys\opt\bin` has to be a part of the value of this variable.
+A: Did you set up `%PATH%`, the environment variable correctly? `C:\msys\opt\bin` has to be a part of the value of this variable.
 
 ***
 Q: How to correctly set up %PATH%?  
 A: To build a GTK+ application, two things must exist in %PATH%: MinGW-w64 GCC and the GTK+ libraries. They're `C:\MinGW\bin` and `C:\msys\opt\bin`, respectively, if you didn't do anything after building the libraries. Personally I don't recommend putting these in the default value of %PATH%. May fuck up something.
 
-So here's what you should do. Open up a command prompt window, intput
+So here's what you should do. Open up a command prompt window, input
 
     set PATH=C:\msys\opt\bin;C:\MinGW\bin;%PATH%
 
