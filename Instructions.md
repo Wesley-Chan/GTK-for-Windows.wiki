@@ -24,6 +24,8 @@ and
 
 When the command prompt goes away, you should now have a working copy of msys and MinGW.
 
+**You should reboot your computer to make the installation of font *DroidSans* take effect.**
+
 ***
 ## Instructions for building the libraries
 1. Start a msys shell as an administrator. You can do this by right clicking on `C:\msys\msys.bat` and choose `Run as administrator`.
