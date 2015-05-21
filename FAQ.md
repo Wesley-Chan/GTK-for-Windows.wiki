@@ -31,6 +31,7 @@ A: It is always recommended that you remove the whole folder `C:\msys\opt` and b
 ***
 Q: Can I run the building scripts (`zlib.sh`, `xz.sh` ...) one by one, not using the script `BUILD_ALL.sh`? I hate the way you capitalize the name of the script.  
 A: Make sure you run this command in your msys prompt first, and run those building scripts in the right order.
+
     . ./LIB_INFO.sh
 
 And you still have to run a script whose name is capitalized. Bite me.
