@@ -25,11 +25,11 @@ Q: How can I tell if the building is successful?
 A: You can check the log files in `lib/logs` after building the libraries, and see if any error occurred.
 
 ***
-Q: If the building process was interrupted, should I do it all over again or I can somehow continue?
+Q: If the building process was interrupted, should I do it all over again or I can somehow continue?  
 A: It is always recommended that you remove the whole folder `C:\msys\opt` and build everything again. But if you've made sure what was going on and it's OK to just continue by checking the logs, you can continue from where it failed.
 
 ***
-Q: Can I run the building scripts (`zlib.sh`, `xz.sh` ...) one by one, not using the script `BUILD_ALL.sh`? I hate the way you capitalize the name of the script.
+Q: Can I run the building scripts (`zlib.sh`, `xz.sh` ...) one by one, not using the script `BUILD_ALL.sh`? I hate the way you capitalize the name of the script.  
 A: Make sure you run this command in your msys prompt first, and run those building scripts in the right order.
     . ./LIB_INFO.sh
 
