@@ -30,7 +30,7 @@ A: `C:\msys\opt`.
 
 ***
 Q: How can I install these libraries?  
-A: They don't need to be installed. Just put them anywhere in your hard drive.
+A: They don't need to be installed. Just put them anywhere you like in your hard drive.
 
 ***
 Q: How can I remove these libraries?  
