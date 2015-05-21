@@ -37,6 +37,10 @@ A: Make sure you run this command in your msys prompt first, and run those build
 And you still have to run a script whose name is capitalized. Bite me.
 
 ***
+Q: Can I build an older version of library X?  
+A: Yes. Open `libs/LIB_INFO.sh`. You'll see a list of all the packages with version number. Change that number, and run `libs/DOWNLOAD_ALL.sh` before you build it.
+
+***
 Q: Where's the building result?  
 A: `C:\msys\opt`.
 
