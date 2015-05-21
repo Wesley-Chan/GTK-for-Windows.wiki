@@ -12,7 +12,7 @@ A: MinGW-w64 GCC 4.9.2, posix, sjlj. Link [here](http://sourceforge.net/projects
 
 ***
 Q: Can I use another compiler?  
-A: This project was used to compile GTK+ by MinGW-w64 GCC, win32, dwarf. It worked. You can also try win32/sjlj and posix/dwarf. They might work, too. But I suppose the original MinGW GCC cannot build glib>2.40.0 without a serious hack.  
+A: This project used to compile GTK+ with MinGW-w64 GCC, win32, dwarf. It worked. You can also try win32/sjlj and posix/dwarf. They might work too. But I suppose the original MinGW GCC cannot build glib>2.40.0 without a serious hack.  
    MSVC? I don't know.
 
 ##About building and installing GTK+/gtkmm libraries
