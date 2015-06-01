@@ -3,7 +3,7 @@
 Q: Why do your scripts need elevated privileges? Are you f**king scamming me?  
 A: The scripts do nothing evil. There're two places actually need elevated privileges.
 
-1. GTK+ needs Adwaita icon theme (since 3.15 IIRC), and Adwaita icon theme needs the font Droid Sans. So, I'm going to install that font on your system, which needs writing access to %SYSTEMROOT%\Fonts and the registry. If you don't like the files I provide, you can [download](http://www.fontsquirrel.com/fonts/droid-sans) them by yourself.
+1. GTK+ needs Adwaita icon theme (since 3.15 IIRC), and Adwaita icon theme needs the font Droid Sans. So, I'm going to install that font on your system, which needs writing access to `%SYSTEMROOT%\Fonts` and the registry. If you don't like the files I provide, you can [download](http://www.fontsquirrel.com/fonts/droid-sans) them by yourself.
 1. `gtk-update-icon-cache.exe` itself has to be run as administrator (go try it). When building GTK+, the makefile will run it for some reason (I didn't dig deep into that).
 
 ***
