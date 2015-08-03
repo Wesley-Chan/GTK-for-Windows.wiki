@@ -8,12 +8,16 @@ A: The scripts do nothing evil. There're two places actually need elevated privi
 
 ***
 Q: What compiler are you using?  
-A: MinGW-w64 GCC 4.9.2, posix, sjlj. Link [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/4.9.2/threads-posix/sjlj/).
+A: MinGW-w64 GCC 5.1.0, posix, sjlj. Link [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/5.1.0/threads-posix/sjlj/).
 
 ***
 Q: Can I use another compiler?  
 A: This project used to compile GTK+ with MinGW-w64 GCC, win32, dwarf. It worked. You can also try win32/sjlj and posix/dwarf. They might work too. But I suppose the original MinGW GCC cannot build glib>2.40.0 without a serious hack.  
    MSVC? I don't know.
+
+***
+Q: Do you have a precompiled bundle for me to download?  
+A: Yes. See the discussion [here](http://stackoverflow.com/questions/6006689/where-can-i-download-precompiled-gtk-3-binaries-or-windows-installer).
 
 ##About building and installing GTK+/gtkmm libraries
 
