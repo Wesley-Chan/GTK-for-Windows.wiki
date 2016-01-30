@@ -1,6 +1,6 @@
 This document shows you how to build GTK+ and its dependencies from scratch on Windows, and use it.
 
-Well first of all, you have to set up your tools. So, the first step:
+Well first of all, you have to set up your tools. So, the first step
 
 1\. Setup a building environment.
 
@@ -31,9 +31,9 @@ When the command prompt goes away, you should now have a working copy of msys an
 1. Start a msys shell as an administrator. You can do this by right clicking on `C:\msys\msys.bat` and choose `Run as administrator`.
 1. Change the directory to `libs`. Again, I mean in that msys shell.
 1. Type `./DOWNLOAD_ALL.sh` and hit Enter. Let it download source code tarballs for you.
-1. Prepare a movie (no, p0rn is not gonna work) and a cup of tea, then type `./BUILD_ALL.sh` and hit Enter.
+1. Prepare a movie and a cup of tea, and maybe some cookies, then type `./BUILD_ALL.sh` and hit Enter.
 1. Watch the movie. Allow your PC a few hours to build them.
-1. Check the log files in `libs/logs`. See if anything wrong.
+1. Check the log files in `libs/logs`. See if there's anything wrong.
 
 The files you want are already in C:\msys\opt.
 
