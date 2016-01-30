@@ -16,6 +16,14 @@ A: This project used to compile GTK+ with MinGW-w64 GCC, win32, dwarf. It worked
    MSVC? I don't know.
 
 ***
+Q: Does your project build a 32-bit version of GTK+, or a 64-bit version?  
+A: Since the scripts are using a 32-bit compiler, the binaries are 32-bit.
+
+***
+Q: How can I build a 64-bit version of GTK+?  
+A: You can try your luck by replacing the MinGW-w64 GCC with a [64-bit version](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/).
+
+***
 Q: Do you have a precompiled bundle for me to download?  
 A: Yes. See the discussion [here](http://stackoverflow.com/questions/6006689/where-can-i-download-precompiled-gtk-3-binaries-or-windows-installer).
 
@@ -26,7 +34,7 @@ A: Please read the [insctructions](https://github.com/Wesley-Chan/GTK-for-Window
 
 ***
 Q: How can I tell if the building is successful?  
-A: You can check the log files in `lib/logs` after building the libraries, and see if any error occurred.
+A: The building scripts will stop upon an error occurred. You can also check the log files in `lib/logs` after building the libraries, and see if any error occurred.
 
 ***
 Q: If the building process was interrupted, should I do it all over again or I can somehow continue?  
@@ -79,7 +87,7 @@ A: Did you set up `%PATH%`, the environment variable correctly? `C:\msys\opt\bin
 
 ***
 Q: How to correctly set up `%PATH%`?  
-A: To build a GTK+ application, two things must exist in `%PATH%`: MinGW-w64 GCC and the GTK+ libraries. They're `C:\MinGW\bin` and `C:\msys\opt\bin`, respectively, if you didn't do anything after building the libraries. Personally I don't recommend putting these in the default value of `%PATH%`. May fuck up something.
+A: To build a GTK+ application, two directories must exist in `%PATH%`: MinGW-w64 GCC and the GTK+ libraries. They're `C:\MinGW\bin` and `C:\msys\opt\bin`, respectively, if you didn't do anything after building the libraries. Personally I don't recommend putting these in the default value of `%PATH%`. May messes up something.
 
 So here's what you should do. Open up a command prompt window, input
 
@@ -96,5 +104,4 @@ A: Sure, you can link it statically, **only if you have the static libraries**.
 
 ***
 Q: So, can I build a static version?  
-A: Unfortunately, GLib doesn't officially support being built statically in Windows. And that's probably not the only reason which blocks the way. I've tried twice, trying to build them into static libraries. One failed. The other one, I got all of them in static version, but they don't link.  
-In conclusion, GTK+ is not meant to be linked statically in Windows. But you're always appreciated to contribute.
+A: Unfortunately, GLib doesn't officially support being built statically in Windows. And that's probably not the only reason which blocks the way, but you're always appreciated to contribute.
