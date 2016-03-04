@@ -30,7 +30,7 @@ A: Yes. See the discussion [here](http://stackoverflow.com/questions/6006689/whe
 ##About building and installing GTK+/gtkmm libraries
 
 Q: How can I build GTK+/gtkmm libraries with your project?  
-A: Please read the [insctructions](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Instructions).
+A: Please read the [Instructions](https://github.com/Wesley-Chan/GTK-for-Windows/wiki/Instructions).
 
 ***
 Q: How can I tell if the building is successful?  
