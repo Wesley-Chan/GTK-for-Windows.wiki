@@ -25,8 +25,8 @@ and
 ***
 ## Instructions for building the libraries
 1. Start a msys shell as an administrator. You can do this by right clicking on `C:\msys\msys.bat` and choose `Run as administrator`.
-1. Change the directory to `libs`. Again, I mean in that msys shell.
-1. Type `./DOWNLOAD_ALL.sh` and hit Enter. Let it download source code tarballs for you.
+1. Change the working directory of said msys shell to `libs`.
+1. Type `./DOWNLOAD_ALL.sh` and hit Enter. Let it download source code tarballs.
 1. Prepare a movie and a cup of tea, and maybe some cookies, then type `./BUILD_ALL.sh` and hit Enter.
 1. Watch the movie. Allow your PC a few hours to build them.
 1. Check the log files in `libs/logs`. See if there's anything wrong.
@@ -36,8 +36,8 @@ The files you want are already in C:\msys\opt.
 ***
 ## How to use these files?
 1. Write your own GTK+ or gtkmm (or both) source code.
-1. Open a Windows command prompt. Administrative privileges not needed this time.
-1. Type `set PATH=C:\msys\opt\bin;C:\MinGW\bin;%PATH%` and press Enter. This will allow you to use MinGW GCC and GTK+/gtkmm in this command prompt. If you've moved these files after building GTK+, change the location of them correspondingly.
+1. Open a Windows command prompt. Administrative privileges not needed.
+1. Type `set PATH=C:\msys\opt\bin;C:\MinGW\bin;%PATH%` and press Enter. This will allow you to use MinGW GCC and GTK+/gtkmm within the lifespan of this command prompt. If you've moved these files after building GTK+, change the locations correspondingly.
 1. Write a makefile.
 1. Build the application from your source code.
 1. Run the application.
@@ -68,7 +68,7 @@ The files you want are already in C:\msys\opt.
     $(BIN): $(SOURCE)
 	    $(CC) $(CFLAGS) $(SOURCE) -o $(BIN) $(LDLIBS)
 
-Put these two files in the same folder. Change the directory of the command prompt which we formally discussed about to that folder. Type `mingw32-make -f Makefile_gtk` in the command prompt and press Enter. So the compilation starts. After that, type `gtk_example.exe` and press Enter, you'll see a blank GTK+ window, if everything goes well.
+Put these two files in the same folder. Change the working directory of the said command prompt to said folder. Type `mingw32-make -f Makefile_gtk` in the command prompt and press Enter. So the compilation starts. After that, type `gtk_example.exe` and press Enter, you should see a blank GTK+ window, if everything goes well.
 
 ####Here's a minimal working example for gtkmm.  
 *Source code below. Save it as `gtkmm_example.cpp`.*
