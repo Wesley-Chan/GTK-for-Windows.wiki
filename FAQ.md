@@ -1,7 +1,7 @@
 ##General questions
 
 Q: Why do your scripts need elevated privileges? Are you f**king scamming me?  
-A: The scripts do nothing evil. There're two places actually need elevated privileges.
+A: The scripts do nothing evil. Elevated privileges are needed in:
 
 1. GTK+ needs Adwaita icon theme (since 3.15 IIRC), and Adwaita icon theme needs the font Droid Sans. So, I'm going to install that font on your system, which needs writing access to `%SYSTEMROOT%\Fonts` and the registry. If you don't like the files I provide, you can [download](http://www.fontsquirrel.com/fonts/droid-sans) them by yourself.
 1. `gtk-update-icon-cache.exe` itself has to be run as administrator (go try it). When building GTK+, the makefile will run it for some reason (I didn't dig deep into that).
@@ -12,20 +12,21 @@ A: MinGW-w64 GCC 5.3.0, posix, sjlj, 32-bit. Link [here](http://sourceforge.net/
 
 ***
 Q: Can I use another compiler?  
-A: This project used to compile GTK+ with MinGW-w64 GCC, win32, dwarf. It worked. You can also try win32/sjlj and posix/dwarf. They might work too. But I suppose the original MinGW GCC cannot build glib>2.40.0 without a serious hack.  
-   MSVC? I don't know.
+A: Yes. You can choose from 8 versions of MinGW-w64 when prompted in `setup.bat`.  
+The latest version of MinGW (4.9.3 as of today) might work too.  
+MSVC is officially supported but you have to build its dependencies with MSVC too (otherwise they don't link). I don't know too much about this and it's out of scope of this project.
 
 ***
 Q: Does your project build a 32-bit version of GTK+, or a 64-bit version?  
-A: Since the scripts are using a 32-bit compiler, the binaries are 32-bit.
-
-***
-Q: How can I build a 64-bit version of GTK+?  
-A: You can try your luck by replacing the MinGW-w64 GCC with a [64-bit version](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win64/Personal%20Builds/mingw-builds/).
+A: It depends on the compiler you chose.
 
 ***
 Q: Do you have a precompiled bundle for me to download?  
 A: Yes. See the discussion [here](http://stackoverflow.com/questions/6006689/where-can-i-download-precompiled-gtk-3-binaries-or-windows-installer).
+
+***
+Q: How do I remove the building environment?  
+A: Remove `C:\msys` and `C:\MinGW`.
 
 ##About building and installing GTK+/gtkmm libraries
 
@@ -62,7 +63,7 @@ A: They don't need to be installed. Just put them anywhere you like in your hard
 
 ***
 Q: How can I remove these libraries?  
-A: Delete the folder `C:\msys\opt`. You can delete the whole `C:\msys` and `C:\MinGW` too, if you don't need them anymore.
+A: Delete the folder `C:\msys\opt`.
 
 ##About using the libraries
 
@@ -87,16 +88,14 @@ A: Did you set up `%PATH%`, the environment variable correctly? `C:\msys\opt\bin
 
 ***
 Q: How to correctly set up `%PATH%`?  
-A: To build a GTK+ application, two directories must exist in `%PATH%`: MinGW-w64 GCC and the GTK+ libraries. They're `C:\MinGW\bin` and `C:\msys\opt\bin`, respectively, if you didn't do anything after building the libraries. Personally I don't recommend putting these in the default value of `%PATH%`. May messes up something.
-
-So here's what you should do. Open up a command prompt window, input
+A: Open up a command prompt window, input
 
     set PATH=C:\msys\opt\bin;C:\MinGW\bin;%PATH%
 
-and press Enter. Then you can build your GTK+ application in the lifespan of this command prompt.
+and press Enter. Then you can build your GTK+ application within the lifespan of this command prompt.
 
 Make a batch file if you find typing this all the time a chore.  
-If you moved `C:\msys\opt` and/or `C:\MinGW\bin` somewhere else, modify that line correspondingly.
+If you have moved `C:\msys\opt` and/or `C:\MinGW\bin` somewhere else, modify that line correspondingly.
 
 ***
 Q: My application is dynamically linked to the libraries. Can I link them statically?  
