@@ -15,14 +15,10 @@ and
 ***
 
 ## Instructions for setting up a building environment
-1. Make sure there is no folder named `msys` or `MinGW` or `mingw32` in your C:\\.
+1. Make sure there is no folder named `msys` or `MinGW` in your C:\\.
 1. Clone this repository.
 1. Start a Windows command prompt as an administrator.
-1. Change the directory to `z_Install`. I mean, in that command prompt.
-1. If you're feeling lucky, just type `INSTALL_ALL.bat` and hit Enter. Please **don't** do it by right clicking and select `Run as administrator`.
-1. As the command prompt being wordy, it will sometimes ask you to hit any key (or Enter). Just do it. But it will also ask you the location of MinGW once (hit y & Enter then n & Enter). Anyway, be aware of the screen and follow the instructions. Simple, huh?
-
-When the command prompt goes away, you should now have a working copy of msys and MinGW.
+1. From the root directory of this project, run `setup.bat`. Please follow the instructions and don't do this by right clicking and selecting "Run as Administrator".
 
 **You should reboot your computer to make the installation of font *DroidSans* take effect.**
 
