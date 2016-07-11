@@ -18,7 +18,7 @@ MSVC is officially supported but you have to build its dependencies with MSVC to
 
 ***
 Q: Does your project build a 32-bit version of GTK+, or a 64-bit version?  
-A: It depends on the compiler you chose.
+A: It depends on the compiler you choose. Mind that most libraries are not officially supported to be built under 64-but Windows.
 
 ***
 Q: Do you have a precompiled bundle for me to download?  
