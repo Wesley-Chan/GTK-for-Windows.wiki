@@ -8,17 +8,17 @@ A: The scripts do nothing evil. Elevated privileges are needed in:
 
 ***
 Q: What compiler are you using?  
-A: MinGW-w64 GCC 5.3.0, posix, sjlj, 32-bit. Link [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/5.3.0/threads-posix/sjlj/).
+A: MinGW-w64 GCC 6.2.0, posix, sjlj, 32-bit. Link [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/5.3.0/threads-posix/sjlj/).
 
 ***
 Q: Can I use another compiler?  
-A: Yes. You can choose from 8 versions of MinGW-w64 when prompted in `setup.bat`.  
-The latest version of MinGW (4.9.3 as of today) might work too.  
-MSVC is officially supported but you have to build its dependencies with MSVC too (otherwise they don't link). I don't know too much about this and it's out of scope of this project.
+A: Yes. You can choose from 8 versions of MinGW-w64 when prompted in `setup.bat`. Caution: 64-bit compilers are not tested and have a great possibility of failing.  
+The latest version of original [MinGW](http://www.mingw.org) might work too.  
+MSVC is officially supported by GTK+ but you have to build its dependencies with MSVC too (otherwise they don't link). I don't know too much about this and it's out of scope of this project.
 
 ***
 Q: Does your project build a 32-bit version of GTK+, or a 64-bit version?  
-A: It depends on the compiler you choose. Mind that most libraries are not officially supported to be built under 64-but Windows.
+A: It depends on the compiler you choose. Mind that most libraries are not officially supported to be built under 64-bit Windows.
 
 ***
 Q: Do you have a precompiled bundle for me to download?  
@@ -35,7 +35,7 @@ A: Please read the [Instructions](https://github.com/Wesley-Chan/GTK-for-Windows
 
 ***
 Q: How can I tell if the building is successful?  
-A: The building scripts will stop upon an error occurred. You can also check the log files in `lib/logs` after building the libraries, and see if any error occurred.
+A: The building scripts will stop when an error occurred. You can also check the log files in `lib/logs` after building the libraries, and see if any error occurred.
 
 ***
 Q: If the building process was interrupted, should I do it all over again or I can somehow continue?  
@@ -99,7 +99,7 @@ If you have moved `C:\msys\opt` and/or `C:\MinGW\bin` somewhere else, modify tha
 
 ***
 Q: My application is dynamically linked to the libraries. Can I link them statically?  
-A: Sure, you can link it statically, **only if you have the static libraries**.
+A: Sure, you can link it statically, only if you have the static libraries.
 
 ***
 Q: So, can I build a static version?  
