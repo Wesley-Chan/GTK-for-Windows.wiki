@@ -8,11 +8,11 @@ A: The scripts do nothing evil. Elevated privileges are needed in:
 
 ***
 Q: What compiler are you using?  
-A: MinGW-w64 GCC 6.2.0, posix, sjlj, 32-bit. Link [here](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/5.3.0/threads-posix/sjlj/).
+A: Personally, [MinGW-w64 GCC 6.2.0, posix, sjlj, 32-bit](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/5.3.0/threads-posix/sjlj/). I should also remind you that according to the download statistic, [MinGW-w64 GCC 6.2.0, posix, dwarf, 32-bit](http://sourceforge.net/projects/mingw-w64/files/Toolchains%20targetting%20Win32/Personal%20Builds/mingw-builds/5.3.0/threads-posix/dwarf/) is more popular.
 
 ***
 Q: Can I use another compiler?  
-A: Yes. You can choose from 8 versions of MinGW-w64 when prompted in `setup.bat`. Caution: 64-bit compilers are not tested and have a great possibility of failing.  
+A: Yes. You can choose from 8 versions of MinGW-w64 when prompted in `setup.bat`. **Caution: 64-bit compilers are not tested and have a great possibility of failing.**  
 The latest version of original [MinGW](http://www.mingw.org) might work too.  
 MSVC is officially supported by GTK+ but you have to build its dependencies with MSVC too (otherwise they don't link). I don't know too much about this and it's out of scope of this project.
 
@@ -22,7 +22,7 @@ A: It depends on the compiler you choose. Mind that most libraries are not offic
 
 ***
 Q: Do you have a precompiled bundle for me to download?  
-A: Yes. See the discussion [here](http://stackoverflow.com/questions/6006689/where-can-i-download-precompiled-gtk-3-binaries-or-windows-installer).
+A: Yes. See the discussion [here](http://stackoverflow.com/questions/6006689/where-can-i-download-precompiled-gtk-3-binaries-or-windows-installer) and [here](http://stackoverflow.com/questions/32662215/how-do-you-install-gtk-3-0-on-windows).
 
 ***
 Q: How do I remove the building environment?  
